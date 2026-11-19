@@ -9,6 +9,8 @@ from dotenv import load_dotenv
 from flask import Flask, jsonify, request
 from werkzeug.security import check_password_hash, generate_password_hash
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
